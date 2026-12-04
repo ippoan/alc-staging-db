@@ -77,7 +77,7 @@ script_name = "alc-staging-db-staging"
 `ALC_MIGRATIONS_REV` の 1 行 (ippoan/alc-migrations の commit SHA) だけを書き換える。`wrangler.toml` の `[build]` が
 `scripts/fetch-migrations.sh` でその版を取り (写しは commit しない)、`scripts/gen-prebuilt-wasm.mjs` が node で
 起動 → migration 全量 → alc_api_rt での書き・読み (RLS) を 1 回通す。CI の dry-run が通れば、merge で
-staging へ配信される。今の版は 39e5183 (migration 177 まで。001〜177 のうち 133 は欠番で 176 本)。
+staging へ配信される。今の版は 56757fc (migration 228 まで。001〜228 のうち 133 は欠番で 227 本)。
 
 ## 128 MB に収めるために
 
